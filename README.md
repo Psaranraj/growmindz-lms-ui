@@ -3,6 +3,8 @@
 Interactive UI design for a learning management system with three roles: student, instructor and admin.
 Built with plain HTML, CSS and JavaScript. No install and no build step.
 
+**[Open the live UI](https://psaranraj.github.io/growmindz-lms-ui/)**
+
 ## Run it
 
 Open `index.html` in Chrome.
