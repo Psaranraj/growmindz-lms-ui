@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Growmindz</title>
+  <meta name="description" content="Growmindz LMS, interactive UI design">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="toast" role="status"></div>
+  <dialog id="drawer" aria-label="Payment details"></dialog>
+  <!-- The order matters: data first, then motion, then the app that uses both. -->
+  <script src="js/data.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
