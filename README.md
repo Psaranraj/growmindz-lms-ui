@@ -1,48 +1,31 @@
-# Growmindz LMS UI
+# Growmindz LMS
 
-Interactive UI design for a learning management system with three roles: student, instructor and admin.
-Built with plain HTML, CSS and JavaScript. No install and no build step.
+UI design and high-level design (HLD) for the Growmindz learning management system.
 
-**[Open the live UI](https://psaranraj.github.io/growmindz-lms-ui/)**
+- **[Open the UI design](https://psaranraj.github.io/growmindz-lms-ui/)**
+- **[Open the HLD](https://psaranraj.github.io/growmindz-lms-ui/hld/)**
 
-## Run it
+## Look around
 
-Open `index.html` in Chrome.
+Use **View as** at the bottom left of the design to switch between Visitor, Student, Instructor and Admin.
 
-To look around as each role, go to **Sign in** and choose Student, Instructor or Admin.
-
-## Pages
-
-| Role | Pages |
+| View as | What you can open |
 |---|---|
-| Public | Home, courses, course details, create account, sign in, payment, certificate check |
-| Student | Dashboard, lesson, quiz, coding practice, assignment, final test, leaderboard, certificates, payments |
-| Instructor | My courses, course builder, grading |
-| Admin | Overview, people, CSV import, batches, payments |
+| Visitor | Home, courses, practice zones, certificate check, sign in, join |
+| Student | My course, lessons, quiz, assignment, marks, live classes, practice, mock interview, resume check, payment, certificate |
+| Instructor | Courses, course builder, answers to check, live classes, practice problems, students, reports |
+| Admin | Certificates, courses, people, payments, coupons, reports |
 
-## Folders
+## Files
 
 ```
-index.html        Loads the styles and scripts
-css/fonts.css     Archivo font
-css/style.css     Colours, layout and components
-css/motion.css    Animations and page transitions
-js/data.js        Sample data and the state that changes while you use it
-js/motion.js      Animation helpers
-js/app.js         Pages, buttons, forms and page switching
-fonts/            Font files and their licence
+index.html          The UI design: styles, sample data and pages in one file
+hld/index.html      The HLD as a web page
+FONT-LICENCE.txt    Licence of the fonts inside both pages
 ```
+
+No install and no build step. To run it on your computer, open `index.html` in Chrome.
 
 ## Status
 
-This is a UI prototype.
-
-- Working: every page, page switching, search and filters, quizzes, running JavaScript practice problems, CSV import checks, CSV download
-- Not included: backend, database, real sign-in and real payments
-- Courses, prices, people and numbers are sample data
-- Changes are kept in memory, so a refresh resets them
-
-## Browser notes
-
-Page transitions need a browser that supports the View Transitions API. Other browsers still show every page, without the transition.
-Animations turn off when the device is set to reduce motion.
+This is a design, not the finished product. Names, fees and marks are samples, and everything you change is saved only in your own browser. Payment, email, live video and AI are not connected.
