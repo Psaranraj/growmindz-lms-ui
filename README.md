@@ -14,7 +14,7 @@ Use **View as** at the bottom left of the design to switch between Visitor, Stud
 | Visitor | Home, courses, practice zones, certificate check, sign in, join |
 | Student | My course, lessons, quiz, assignment, marks, live classes, practice, mock interview, resume check, payment, certificate |
 | Instructor | Courses, course builder, answers to check, live classes, practice problems, students, reports |
-| Admin | Certificates, courses, people, payments, coupons, reports |
+| Admin | Certificates, courses, course builder, people, payments, coupons, reports |
 
 ## Files
 
