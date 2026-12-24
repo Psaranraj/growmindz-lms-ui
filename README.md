@@ -28,4 +28,4 @@ No install and no build step. To run it on your computer, open `index.html` in C
 
 ## Status
 
-This is a design, not the finished product. Names, fees and marks are samples, and everything you change is saved only in your own browser. Payment, email, live video and AI are not connected.
+This is a design, not the finished product. Names, fees and marks are samples, and everything you change is saved only in your own browser. Payment and live video are not connected.
